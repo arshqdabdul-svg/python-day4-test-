@@ -7,9 +7,17 @@ Original file is located at
     https://colab.research.google.com/drive/1Q1UvD381KBnqk3INKi6AUsWh33vTq26o
 """
 
+
+
+
+
 # print greetins
 name = input("name:")
 print("hello", name)
+
+
+
+
 
 # creat a sentence
 name = input("name:")
@@ -17,20 +25,36 @@ age = int(input("age:"))
 city = (input("city:"))
 print("my name is", name, "my age is", age,  "years old", "iam from", city)
 
+
+
+
+
 # converting values a to b, b to a
 a = 5
 b = 10
 print("a=", b, "b=",a)
+
+
+
+
 
 # converting celcius degree to fahrenheit
 celsius = float(input("Enter temperature in Celsius: "))
 fahrenheit = (celsius * 9/5) + 32
 print(celsius, "degree celcius is equal to ", fahrenheit,"fahrenheit")
 
+
+
+
+
 #printing 1 to 100 numbers with out 10 number
 for i in range(1, 101):
   if  i !=10:
       print(i)
+
+
+
+
 
 # correct word to reverse word
 word = "zaheer"
